@@ -1,0 +1,17 @@
+# Bo qua file bo cai nang va file nen
+*.zip
+*.exe
+*.msi
+*.rar
+*.7z
+
+# Thu muc tam / giai nen
+VNPT_CA_Plugin_Setup/
+VNPT-CA_BoCaiPlugin/
+
+# File he thong Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
+$RECYCLE.BIN/
